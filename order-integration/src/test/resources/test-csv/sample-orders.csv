@@ -1,0 +1,3 @@
+routAtt,Street(line1),city,state,zipCode,orderType,expectedShipDate,estArrivalDate,upcQty
+2RNH,,Kailua,HI,96734,CO,,,194145406640:1
+3RNH,,FAIRBANKS,AK,99701,CO,,,194145406640:1;194145406640:2

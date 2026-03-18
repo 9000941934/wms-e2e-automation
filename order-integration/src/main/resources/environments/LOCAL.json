@@ -1,0 +1,14 @@
+{
+  "dbUrl": "jdbc:h2:mem:wms_local;MODE=Oracle;DB_CLOSE_DELAY=-1",
+  "dbUser": "sa",
+  "dbPass": "",
+  "topicName": "",
+  "queueName": "",
+  "serverUrl": "",
+  "emsUser": "",
+  "emsPass": "",
+  "sslIdentity": "",
+  "sslTrustedCertificate": "",
+  "sslPassword": "",
+  "fillLocationNbr": "6057"
+}

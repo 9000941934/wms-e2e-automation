@@ -1,0 +1,13 @@
+{
+  "name": "haf-california",
+  "environment": "INT",
+  "orderType": "HAF",
+  "routeAttribute": "3RNH",
+  "street": "",
+  "city": "BAKERSFIELD",
+  "state": "CA",
+  "zipCode": "93304",
+  "upcQty": "1941454066403:1",
+  "expectedShipDate": "",
+  "estArrivalDate": ""
+}

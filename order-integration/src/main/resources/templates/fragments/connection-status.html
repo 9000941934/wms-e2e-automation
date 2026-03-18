@@ -1,0 +1,8 @@
+<div th:fragment="connectionStatus" xmlns:th="http://www.thymeleaf.org">
+    <mark th:if="${connected}" class="success-mark"
+          data-testid="db-connection-status" data-connected="true"
+          th:text="'&#x2713; ' + ${message}">Connected</mark>
+    <mark th:if="${!connected}" class="error"
+          data-testid="db-connection-status" data-connected="false"
+          th:text="'&#x2717; ' + ${message}">Failed</mark>
+</div>

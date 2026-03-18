@@ -1,0 +1,34 @@
+# Build output
+order-integration/target/
+
+# IDE
+.idea/
+*.iml
+.vscode/
+.settings/
+.classpath
+.project
+.factorypath
+
+# OS
+.DS_Store
+
+# Maven wrapper
+order-integration/.mvn/wrapper/maven-wrapper.jar
+
+# Generated order XMLs (runtime output, not source)
+order-integration/generated/
+
+# Node
+e2e/node_modules/
+e2e/test-results/
+e2e/playwright-report/
+
+# Certs (sensitive)
+order-integration/certs/
+
+# Env files may contain credentials
+*.env
+
+# Claude Code
+.claude/

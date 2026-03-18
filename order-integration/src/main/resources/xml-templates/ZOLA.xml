@@ -1,0 +1,320 @@
+$Header:
+JMSMessageID=ID:EMS-SSLSERVER-APPS-AINGE2_UAT03.207A5841A5DC1:1115DAB
+JMSTimestamp=Wed Jul 12 15:20:20 585 EDT 2017
+JMSDestination=Topic[M.AIN.EOSEMS.ORDER.ORDEREVENTS.V1]
+JMSDeliveryMode=PERSISTENT
+JMSDeliveryTime=Wed Jul 12 15:20:20 585 EDT 2017
+JMSPriority=4
+$Properties:
+orderTypeCode=String:Digital
+subclientID=String:SITE
+clientID=String:MCOM
+partnerOrderID=String:Zola123456
+eventTypePositionOffset=String:0010000000000000000000000000000000000000000000000000000000000000
+fulfillmentChannelCode=String:PS
+eventType=String:SHPRTFIL
+orderMethod=String:PS
+salesOrderStatus=String:6
+correlationID=String:1fe452f9-a8ae-4aff-af43-4dbe41cf4c2e
+locationTypeCode=String:PS
+orderManagementApplicationCode=String:FIL
+formatType=String:ORDDTLV1.1
+sellingChannelCode=String:MCOM
+orderID=Long:191949225
+JMSXDeliveryCount=Integer:1
+sellZLDivisionNbr=Integer:71
+fillLocationNbr=Integer:3831
+replayFlag=Boolean:false
+$TextBody:<?xml version="1.0" encoding="UTF-8"?>
+<ns0:fulfillmentOrder xmlns:ns0="http://www.mst.macys.com/main/eos/fulfillmentOrder/orderDetails.v1.1">
+   <ns0:orderHeader>
+      <ns0:orderID>191949225</ns0:orderID>
+      <ns0:orderTypeCode>Digital</ns0:orderTypeCode>
+      <ns0:partnerInfo>
+         <ns0:partnerOrderID>Zola123456</ns0:partnerOrderID>
+         <ns0:seperatorPartnerInfo0>0</ns0:seperatorPartnerInfo0>
+         <ns0:seperatorPartnerInfo1>1</ns0:seperatorPartnerInfo1>
+      </ns0:partnerInfo>
+      <ns0:eventType>SHPRTFIL</ns0:eventType>
+      <ns0:messageCreateTimeStamp>2023-07-20T18:35:20.054Z</ns0:messageCreateTimeStamp>
+      <ns0:messageCreateUTCTimeStamp>2023-07-20T18:35:20.054Z</ns0:messageCreateUTCTimeStamp>
+      <ns0:orderConfirmationTimeStamp>2023-07-20T18:35:17.277Z</ns0:orderConfirmationTimeStamp>
+      <ns0:orderConfirmationUTCTimeStamp>2023-07-20T18:35:17.277Z</ns0:orderConfirmationUTCTimeStamp>
+      <ns0:fulfillmentChannelInfo>
+         <ns0:fulfillmentChannelCode>POOL</ns0:fulfillmentChannelCode>
+         <ns0:seperatorFulfillmentChannelInfo0>0</ns0:seperatorFulfillmentChannelInfo0>
+      </ns0:fulfillmentChannelInfo>
+      <ns0:orderStatusCode>6</ns0:orderStatusCode>
+      <ns0:orderStatusDescription>PRINTED</ns0:orderStatusDescription>
+      <ns0:sellZLDivisionNbr>71</ns0:sellZLDivisionNbr>
+      <ns0:sellZLLocationNbr>128</ns0:sellZLLocationNbr>
+      <ns0:source>
+         <ns0:clientID />
+         <ns0:sellingChannelCode>ZOLA</ns0:sellingChannelCode>
+         <ns0:seperatorSource0>0</ns0:seperatorSource0>
+         <ns0:separatorSource1>1</ns0:separatorSource1>
+      </ns0:source>
+      <ns0:orderTotals>
+         <ns0:totalPurchaseAmount>11.98</ns0:totalPurchaseAmount>
+         <ns0:seperatorOrderTotals0>0</ns0:seperatorOrderTotals0>
+         <ns0:seperatorOrderTotals1>1</ns0:seperatorOrderTotals1>
+      </ns0:orderTotals>
+      <ns0:billingAddress>
+         <ns0:contact>
+            <ns0:name>
+               <ns0:seperatorName0>0</ns0:seperatorName0>
+               <ns0:seperatorName1>1</ns0:seperatorName1>
+            </ns0:name>
+            <ns0:address>
+               <ns0:seperatorAddress0>0</ns0:seperatorAddress0>
+            </ns0:address>
+            <ns0:seperatorContact0>0</ns0:seperatorContact0>
+         </ns0:contact>
+      </ns0:billingAddress>
+      <ns0:seperatorOrderHeader0>0</ns0:seperatorOrderHeader0>
+      <ns0:taxList>
+         <ns0:taxType>
+            <ns0:taxExempt>
+               <ns0:seperatorTaxExempt0>0</ns0:seperatorTaxExempt0>
+            </ns0:taxExempt>
+            <ns0:seperatorTaxType0>0</ns0:seperatorTaxType0>
+            <ns0:seperatorTaxType1>1</ns0:seperatorTaxType1>
+         </ns0:taxType>
+      </ns0:taxList>
+      <ns0:locationTypeCode>PS</ns0:locationTypeCode>
+      <ns0:seperatorOrderHeader1>1</ns0:seperatorOrderHeader1>
+      <ns0:seperatorOrderHeader2>2</ns0:seperatorOrderHeader2>
+   </ns0:orderHeader>
+   <ns0:lineItemList>
+      <ns0:lineItem>
+         <ns0:lineItemType>
+            <ns0:lineID>1</ns0:lineID>
+            <ns0:orderID>191949225</ns0:orderID>
+            <ns0:lineCrossReference>1</ns0:lineCrossReference>
+            <ns0:shipmentID>1</ns0:shipmentID>
+            <ns0:upc>194959561603</ns0:upc>
+            <ns0:quantity>2</ns0:quantity>
+            <ns0:originalQty>2</ns0:originalQty>
+            <ns0:adjustedQty>0</ns0:adjustedQty>
+            <ns0:surchargeAmount>0</ns0:surchargeAmount>
+            <ns0:sellingChannelCode>MCOM</ns0:sellingChannelCode>
+            <ns0:lineItemStatus>6</ns0:lineItemStatus>
+            <ns0:lineItemStatusDescription>PRINTED</ns0:lineItemStatusDescription>
+            <ns0:fulfillmentChannelInfo>
+               <ns0:fulfillmentChannelCode>POOL</ns0:fulfillmentChannelCode>
+               <ns0:seperatorFulfillmentChannelInfo0>0</ns0:seperatorFulfillmentChannelInfo0>
+            </ns0:fulfillmentChannelInfo>
+            <ns0:fillZLDivisionNbr>71</ns0:fillZLDivisionNbr>
+            <ns0:fillZLLocationNbr>858</ns0:fillZLLocationNbr>
+            <ns0:retailPrice>5.99</ns0:retailPrice>
+            <ns0:deptNbr>689</ns0:deptNbr>
+            <ns0:expectedShipDate>2023-07-24</ns0:expectedShipDate>
+            <ns0:seperatorLineItem0>0</ns0:seperatorLineItem0>
+            <ns0:shipDeliveryList>
+               <ns0:shipDeliveryDetails>
+                  <ns0:shipDeliveryDetailsType>
+                     <ns0:deliveryType>3</ns0:deliveryType>
+                     <ns0:seperatorDeliveryDetails0>0</ns0:seperatorDeliveryDetails0>
+                     <ns0:seperatorDeliveryDetails1>1</ns0:seperatorDeliveryDetails1>
+                  </ns0:shipDeliveryDetailsType>
+               </ns0:shipDeliveryDetails>
+            </ns0:shipDeliveryList>
+            <ns0:retailTaxAmount>0</ns0:retailTaxAmount>
+            <ns0:separatorLineItem1>1</ns0:separatorLineItem1>
+            <ns0:separatorLineItem2>2</ns0:separatorLineItem2>
+            <ns0:separatorLineItem3>3</ns0:separatorLineItem3>
+            <ns0:separatorLineItem4>4</ns0:separatorLineItem4>
+            <ns0:separatorLineItem5>5</ns0:separatorLineItem5>
+            <ns0:separatorLineItem6>6</ns0:separatorLineItem6>
+            <ns0:separatorLineItem7>7</ns0:separatorLineItem7>
+            <ns0:separatorLineItem8>8</ns0:separatorLineItem8>
+            <ns0:separatorLineItem9>9</ns0:separatorLineItem9>
+         </ns0:lineItemType>
+      </ns0:lineItem>
+	  
+	  <!--ns0:lineItem>
+         <ns0:lineItemType>
+            <ns0:lineID>2</ns0:lineID>
+            <ns0:orderID>191949225</ns0:orderID>
+            <ns0:lineCrossReference>1</ns0:lineCrossReference>
+            <ns0:shipmentID>1</ns0:shipmentID>
+            <ns0:upc>195093183645</ns0:upc>
+            <ns0:quantity>2</ns0:quantity>
+            <ns0:originalQty>2</ns0:originalQty>
+            <ns0:adjustedQty>0</ns0:adjustedQty>
+            <ns0:surchargeAmount>0</ns0:surchargeAmount>
+            <ns0:sellingChannelCode>MCOM</ns0:sellingChannelCode>
+            <ns0:lineItemStatus>6</ns0:lineItemStatus>
+            <ns0:lineItemStatusDescription>PRINTED</ns0:lineItemStatusDescription>
+            <ns0:fulfillmentChannelInfo>
+               <ns0:fulfillmentChannelCode>POOL</ns0:fulfillmentChannelCode>
+               <ns0:seperatorFulfillmentChannelInfo0>0</ns0:seperatorFulfillmentChannelInfo0>
+            </ns0:fulfillmentChannelInfo>
+            <ns0:fillZLDivisionNbr>71</ns0:fillZLDivisionNbr>
+            <ns0:fillZLLocationNbr>858</ns0:fillZLLocationNbr>
+            <ns0:retailPrice>5.99</ns0:retailPrice>
+            <ns0:deptNbr>689</ns0:deptNbr>
+            <ns0:expectedShipDate>2023-07-24</ns0:expectedShipDate>
+            <ns0:seperatorLineItem0>0</ns0:seperatorLineItem0>
+            <ns0:shipDeliveryList>
+               <ns0:shipDeliveryDetails>
+                  <ns0:shipDeliveryDetailsType>
+                     <ns0:deliveryType>3</ns0:deliveryType>
+                     <ns0:seperatorDeliveryDetails0>0</ns0:seperatorDeliveryDetails0>
+                     <ns0:seperatorDeliveryDetails1>1</ns0:seperatorDeliveryDetails1>
+                  </ns0:shipDeliveryDetailsType>
+               </ns0:shipDeliveryDetails>
+            </ns0:shipDeliveryList>
+            <ns0:retailTaxAmount>0</ns0:retailTaxAmount>
+            <ns0:separatorLineItem1>1</ns0:separatorLineItem1>
+            <ns0:separatorLineItem2>2</ns0:separatorLineItem2>
+            <ns0:separatorLineItem3>3</ns0:separatorLineItem3>
+            <ns0:separatorLineItem4>4</ns0:separatorLineItem4>
+            <ns0:separatorLineItem5>5</ns0:separatorLineItem5>
+            <ns0:separatorLineItem6>6</ns0:separatorLineItem6>
+            <ns0:separatorLineItem7>7</ns0:separatorLineItem7>
+            <ns0:separatorLineItem8>8</ns0:separatorLineItem8>
+            <ns0:separatorLineItem9>9</ns0:separatorLineItem9>
+         </ns0:lineItemType>
+      </ns0:lineItem-->
+	  
+	  
+   </ns0:lineItemList>
+   <ns0:shipmentList>
+      <ns0:shipment>
+         <ns0:shipmentDetailsType>
+            <ns0:orderID>191949225</ns0:orderID>
+            <ns0:partnerInfo>
+               <ns0:partnerOrderID />
+               <ns0:seperatorPartnerInfo0>0</ns0:seperatorPartnerInfo0>
+               <ns0:seperatorPartnerInfo1>1</ns0:seperatorPartnerInfo1>
+            </ns0:partnerInfo>
+            <ns0:shipmentID>1</ns0:shipmentID>
+            <ns0:fillZLDivisionNbr>71</ns0:fillZLDivisionNbr>
+            <ns0:fillZLLocationNbr>858</ns0:fillZLLocationNbr>
+            <ns0:fillLocationNbr>3831</ns0:fillLocationNbr>
+            <ns0:shipType>1</ns0:shipType>
+            <ns0:shipTypeDescription>SHIPMENT</ns0:shipTypeDescription>
+            <ns0:shippingAddress>
+               <ns0:contact>
+                  <ns0:name>
+                     <ns0:firstName>Zola</ns0:firstName>
+                     <ns0:lastName>Team</ns0:lastName>
+                     <ns0:seperatorName0>0</ns0:seperatorName0>
+                     <ns0:seperatorName1>1</ns0:seperatorName1>
+                  </ns0:name>
+                  <ns0:attn />
+                  <ns0:address>
+                     <ns0:line1>250 Greenwich Street</ns0:line1>
+                     <ns0:line2>39th Floor - Zola</ns0:line2>
+                     <ns0:city>New York</ns0:city>
+                     <ns0:state>NY</ns0:state>
+                     <ns0:zipCode>10007</ns0:zipCode>
+                     <ns0:countryCode>USA</ns0:countryCode>
+                     <ns0:seperatorAddress0>0</ns0:seperatorAddress0>
+                  </ns0:address>
+                  <ns0:addressType>Residence</ns0:addressType>
+                  <ns0:seperatorContact0>0</ns0:seperatorContact0>
+               </ns0:contact>
+            </ns0:shippingAddress>
+            <ns0:additionalAddressFee>0</ns0:additionalAddressFee>
+            <ns0:shipStatusCode>6</ns0:shipStatusCode>
+            <ns0:shipStatusDescription>PRINTED</ns0:shipStatusDescription>
+            <ns0:upCharge>
+               <ns0:upchargeFeeAmount>0</ns0:upchargeFeeAmount>
+               <ns0:seperatorUpCharge0>0</ns0:seperatorUpCharge0>
+            </ns0:upCharge>
+            <ns0:slidingScale>
+               <ns0:baseFeeAmount>0</ns0:baseFeeAmount>
+               <ns0:seperatorSlidingScale0>0</ns0:seperatorSlidingScale0>
+            </ns0:slidingScale>
+           <!-- <ns0:giftwrap>
+               <ns0:wrapType>N</ns0:wrapType>
+               <ns0:giftWrapFeeAmount>0</ns0:giftWrapFeeAmount>
+               <ns0:giftGreeting>this is a test order</ns0:giftGreeting>
+               <ns0:isAGiftFlag>true</ns0:isAGiftFlag>
+               <ns0:seperatorGiftWrap0>0</ns0:seperatorGiftWrap0>
+               <ns0:giftWrapFlag>false</ns0:giftWrapFlag>
+               <ns0:seperatorGiftWrap1>1</ns0:seperatorGiftWrap1>
+            </ns0:giftwrap>-->
+            <ns0:taxList>
+               <ns0:taxType>
+                  <ns0:totalPurchaseTaxAmount>0</ns0:totalPurchaseTaxAmount>
+                  <ns0:totalShippingTaxAmount>0</ns0:totalShippingTaxAmount>
+                  <ns0:totalGiftWrapTaxAmount>0</ns0:totalGiftWrapTaxAmount>
+                  <ns0:seperatorTaxType0>0</ns0:seperatorTaxType0>
+                  <ns0:miscellanousTaxAmount>0</ns0:miscellanousTaxAmount>
+                  <ns0:seperatorTaxType1>1</ns0:seperatorTaxType1>
+               </ns0:taxType>
+            </ns0:taxList>
+            <ns0:fdIndicator />
+            <ns0:source>
+               <ns0:sellingChannelCode>MCOM</ns0:sellingChannelCode>
+               <ns0:seperatorSource0>0</ns0:seperatorSource0>
+               <ns0:separatorSource1>1</ns0:separatorSource1>
+            </ns0:source>
+            <ns0:shippingChargeAmount>0</ns0:shippingChargeAmount>
+            <ns0:shipDeliveryLIst>
+               <ns0:shipDeliveryDetails>
+                  <ns0:shipDeliveryDetailsType>
+                     <ns0:shipmentID>1</ns0:shipmentID>
+                     <ns0:estArrivalDate>2025-02-10</ns0:estArrivalDate>
+                     <ns0:deliveryType>3</ns0:deliveryType>
+                     <ns0:deliveryTypeDescription>GROUND</ns0:deliveryTypeDescription>
+                     <ns0:expectedShipDate>2025-02-03</ns0:expectedShipDate>
+                     <ns0:expectedShipTime>00:00:00Z</ns0:expectedShipTime>
+                     <ns0:seperatorDeliveryDetails0>0</ns0:seperatorDeliveryDetails0>
+                     <ns0:seperatorDeliveryDetails1>1</ns0:seperatorDeliveryDetails1>
+                  </ns0:shipDeliveryDetailsType>
+               </ns0:shipDeliveryDetails>
+            </ns0:shipDeliveryLIst>
+            <ns0:shipmentTotalDollars>
+               <ns0:retailShipmentTotal>11.98</ns0:retailShipmentTotal>
+               <ns0:retailTaxTotal>0</ns0:retailTaxTotal>
+               <ns0:seperatorShpmentTotalsInfo0>0</ns0:seperatorShpmentTotalsInfo0>
+               <ns0:retailShipmentTaxFeeTotal>11.98</ns0:retailShipmentTaxFeeTotal>
+               <ns0:seperatorShpmentTotalsInfo1>1</ns0:seperatorShpmentTotalsInfo1>
+            </ns0:shipmentTotalDollars>
+            <ns0:seperatorShipment0>0</ns0:seperatorShipment0>
+            <ns0:shipToRegistryFlag />
+            <ns0:dcControlNbr>112</ns0:dcControlNbr>
+            <ns0:fulfillmentNbr>F191949225</ns0:fulfillmentNbr>
+            <ns0:seperatorShipment1>1</ns0:seperatorShipment1>
+            <ns0:currentShipmentIndicator />
+            <ns0:currentShipmentDescription>Current</ns0:currentShipmentDescription>
+            <ns0:seperatorShipment2>2</ns0:seperatorShipment2>
+            <ns0:giftRegistrant1 />
+            <ns0:giftRecipientEmail />
+            <ns0:seperatorShipment3>3</ns0:seperatorShipment3>
+            <ns0:seperatorShipment4>4</ns0:seperatorShipment4>
+            <ns0:shipAloneInd>N</ns0:shipAloneInd>
+            <ns0:seperatorShipment5>5</ns0:seperatorShipment5>
+            <ns0:masterCartonList />
+            <ns0:seperatorShipment6>6</ns0:seperatorShipment6>
+         </ns0:shipmentDetailsType>
+      </ns0:shipment>
+   </ns0:shipmentList>
+   <ns0:seperatorFulfillmentOrder0>0</ns0:seperatorFulfillmentOrder0>
+   <ns0:seperatorOrderHeader1>1</ns0:seperatorOrderHeader1>
+   <ns0:inventoryDeltaList>
+      <ns0:inventoryDelta>
+         <ns0:inventoryDeltaActionCode>PICKONLY</ns0:inventoryDeltaActionCode>
+         <ns0:orderManagementSendorCode>UOP</ns0:orderManagementSendorCode>
+         <ns0:inventoryDeltaDatetime>2023-07-20T18:35:20.054Z</ns0:inventoryDeltaDatetime>
+         <ns0:inventoryDeltaUTCDatetime>2023-07-20T18:35:20.054Z</ns0:inventoryDeltaUTCDatetime>
+         <ns0:mediaDate>2023-07-20</ns0:mediaDate>
+         <ns0:processName>RTF</ns0:processName>
+         <ns0:orderID>191949225</ns0:orderID>
+         <ns0:shipmentID>1</ns0:shipmentID>
+         <ns0:lineID>1</ns0:lineID>
+         <ns0:deptNbr>689</ns0:deptNbr>
+         <ns0:locationNbr>6057</ns0:locationNbr>
+         <ns0:quantity>2</ns0:quantity>
+         <ns0:upc>037882159687</ns0:upc>
+         <ns0:seperatorInventoryDelta0>0</ns0:seperatorInventoryDelta0>
+      </ns0:inventoryDelta>
+   </ns0:inventoryDeltaList>
+   <ns0:orderManagementApplicationCode>UOP</ns0:orderManagementApplicationCode>
+   <ns0:seperatorFulfillmentOrder2>2</ns0:seperatorFulfillmentOrder2>
+   <ns0:seperatorFulfillmentOrder3>3</ns0:seperatorFulfillmentOrder3>
+</ns0:fulfillmentOrder>

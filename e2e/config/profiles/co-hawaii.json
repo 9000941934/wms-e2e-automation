@@ -1,0 +1,13 @@
+{
+  "name": "co-hawaii",
+  "environment": "INT",
+  "orderType": "CO",
+  "routeAttribute": "2RNH",
+  "street": "",
+  "city": "Kailua",
+  "state": "HI",
+  "zipCode": "96734",
+  "upcQty": "1941454066401:1",
+  "expectedShipDate": "",
+  "estArrivalDate": ""
+}

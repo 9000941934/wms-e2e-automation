@@ -1,0 +1,16 @@
+{
+  "dbUrl": "jdbc:oracle:thin:@WMSSTR4FDB:1521/WMSSTR4F",
+  "dbUser": "MSTBFPRD",
+  "dbPass": "V2VsY29tZTE",
+  "topicName": "",
+  "queueName2": "M.D2C.WMOK.ORDER.OSM.EVENT.RECEIVE",
+  "queueName": "M.D2C.WMPD.ORDER.OSM.EVENT.RECEIVE",
+  "serverUrl": "ssl://tibenpas005.federated.fds:7362,ssl://tibenpas006.federated.fds:7362",
+  "emsUser": "admd2cwms",
+  "emsPass": "YWRtZDJjd21z",
+  "sslIdentity": "./certs/WMSESSNP.P12",
+  "sslTrustedCertificate": "./certs/MacysRootCA.pem",
+  "sslPassword": "YmFkcGFzc3dvcmQx",
+  "fillLocationNbr": "3831"
+}
+

@@ -1,0 +1,94 @@
+<ns0:fulfillmentOrder xmlns:ns0="http://www.mst.macys.com/main/eos/fulfillmentOrder/orderDetails.v1.1">
+    
+    
+    
+    <ns0:seperatorFulfillmentOrder0>0</ns0:seperatorFulfillmentOrder0>
+    <ns0:seperatorOrderHeader1>1</ns0:seperatorOrderHeader1>
+    <ns0:seperatorFulfillmentOrder2>2</ns0:seperatorFulfillmentOrder2>
+    <ns0:seperatorFulfillmentOrder3>3</ns0:seperatorFulfillmentOrder3>
+<ns0:orderHeader>
+        <ns0:orderID>10002488</ns0:orderID>
+        <ns0:orderTypeCode>Movement</ns0:orderTypeCode>
+        <ns0:eventType>SHPRTFIL</ns0:eventType>
+        <ns0:messageCreateTimeStamp>2024-05-02T12:01:15.137-04:00</ns0:messageCreateTimeStamp>
+        <ns0:messageCreateUTCTimeStamp>2024-05-02T16:01:15.137Z</ns0:messageCreateUTCTimeStamp>
+        <ns0:orderConfirmationTimeStamp>2024-12-09T00:00:00-05:00</ns0:orderConfirmationTimeStamp>
+        <ns0:orderConfirmationUTCTimeStamp>2024-05-02T04:00:00Z</ns0:orderConfirmationUTCTimeStamp>
+        <ns0:orderStatusCode>10</ns0:orderStatusCode>
+        <ns0:seperatorOrderHeader0>0</ns0:seperatorOrderHeader0>
+        <ns0:orderSubType>TRQ</ns0:orderSubType>
+        <ns0:businessFunction>HAF</ns0:businessFunction>
+        <ns0:returnToVendorStatusCode/>
+        <ns0:seperatorOrderHeader1>1</ns0:seperatorOrderHeader1>
+        <ns0:orderSplitQty>1</ns0:orderSplitQty>
+        <ns0:totalLineItemQty>4</ns0:totalLineItemQty>
+        <ns0:seperatorOrderHeader2>2</ns0:seperatorOrderHeader2>
+    </ns0:orderHeader><ns0:shipmentList>
+        <ns0:shipment>
+            <ns0:shipmentDetailsType>
+                <ns0:shipmentID>10002488</ns0:shipmentID>
+                <ns0:fillZLDivisionNbr>71</ns0:fillZLDivisionNbr>
+                <ns0:fillZLLocationNbr>870</ns0:fillZLLocationNbr>
+                <ns0:fillLocationNbr>6057</ns0:fillLocationNbr>
+                <ns0:shippingAddress>
+                    <ns0:contact>
+                        <ns0:name>
+                            <ns0:seperatorName0>0</ns0:seperatorName0>
+                            <ns0:companyName>HAF UPS Ground</ns0:companyName>
+                            <ns0:seperatorName1>1</ns0:seperatorName1>
+                        </ns0:name>
+                        <ns0:address>
+                            <ns0:line1>1320 BROADWAY PLAZA</ns0:line1>
+                            <ns0:line2/>
+                            <ns0:city>BAKERSFIELD</ns0:city>
+                            <ns0:state>CA</ns0:state>
+                            <ns0:zipCode>93304</ns0:zipCode>
+                            <ns0:countryCode>USA</ns0:countryCode>
+                            <ns0:seperatorAddress0>0</ns0:seperatorAddress0>
+                        </ns0:address>
+                        <ns0:addressType>Residence</ns0:addressType>
+                        <ns0:seperatorContact0>0</ns0:seperatorContact0>
+                        <ns0:attn>MACY'S/HAF/WALNUT CREEK BROADWAY PLAZA</ns0:attn>
+                    </ns0:contact>
+                </ns0:shippingAddress>
+                <ns0:holdDate>2018-09-14</ns0:holdDate>
+                <ns0:shipDeliveryLIst>
+                    <ns0:shipDeliveryDetails>
+                        <ns0:shipDeliveryDetailsType>
+                            <ns0:deliveryType>3</ns0:deliveryType>
+                            <ns0:expectedShipDate>2025-09-08</ns0:expectedShipDate>
+                            <ns0:expectedShipTime>23:59:00-04:00</ns0:expectedShipTime>
+                            <ns0:estArrivalDate>2025-09-17-04:00</ns0:estArrivalDate>
+                            <ns0:seperatorDeliveryDetails0>0</ns0:seperatorDeliveryDetails0>
+                            <ns0:seperatorDeliveryDetails1>1</ns0:seperatorDeliveryDetails1>
+                        </ns0:shipDeliveryDetailsType>
+                    </ns0:shipDeliveryDetails>
+                </ns0:shipDeliveryLIst>
+                <ns0:seperatorShipment0>0</ns0:seperatorShipment0>
+                <ns0:seperatorShipment1>1</ns0:seperatorShipment1>
+                <ns0:seperatorShipment2>2</ns0:seperatorShipment2>
+                <ns0:seperatorShipment3>3</ns0:seperatorShipment3>
+                <ns0:itemsPerSplitQty>4</ns0:itemsPerSplitQty>
+                <ns0:packageSplitSequenceNbr>1</ns0:packageSplitSequenceNbr>
+                <ns0:seperatorShipment4>4</ns0:seperatorShipment4>
+                <ns0:shipToLocationNbr>5032</ns0:shipToLocationNbr>
+            </ns0:shipmentDetailsType>
+        </ns0:shipment>
+    </ns0:shipmentList><ns0:lineItemList>
+        
+    <ns0:lineItem>
+            <ns0:lineItemType>
+                <ns0:lineID>1</ns0:lineID>
+                <ns0:shipmentID>10002488</ns0:shipmentID>
+                <ns0:upc>3145891165708</ns0:upc>
+                <ns0:quantity>1</ns0:quantity>
+                <ns0:seperatorLineItem0>0</ns0:seperatorLineItem0>
+                <ns0:separatorLineItem1>1</ns0:separatorLineItem1>
+                <ns0:pickVariableQuantityFlg/>
+                <ns0:separatorLineItem2>2</ns0:separatorLineItem2>
+                <ns0:separatorLineItem3>3</ns0:separatorLineItem3>
+                <ns0:separatorLineItem4>4</ns0:separatorLineItem4>
+                <ns0:separatorLineItem5>5</ns0:separatorLineItem5>
+                <ns0:separatorLineItem6>6</ns0:separatorLineItem6>
+            </ns0:lineItemType>
+        </ns0:lineItem></ns0:lineItemList></ns0:fulfillmentOrder>

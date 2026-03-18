@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org" lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title th:text="${pageTitle != null ? pageTitle + ' - Order Integration' : 'Order Integration'}">Order Integration</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@picocss/pico@2/css/pico.min.css">
+    <link rel="stylesheet" th:href="@{/css/style.css?v=2}">
+    <script src="https://cdn.jsdelivr.net/npm/htmx.org@2.0.4/dist/htmx.min.js"
+            integrity="sha384-HGfztofotfshcF7+8n44JQL2oJmowVChPTg48S+jvZoztPfvwD79OC/LTtG6dMp+"
+            crossorigin="anonymous"></script>
+</head>
+<body>
+    <nav class="container">
+        <ul>
+            <li><strong>Order Integration</strong></li>
+        </ul>
+        <ul>
+            <li><a th:href="@{/}">New Order</a></li>
+        </ul>
+    </nav>
+
+    <main class="container" th:insert="~{${view} :: content}">
+    </main>
+
+    <footer class="container">
+        <small>Order Integration Tool v1.0</small>
+    </footer>
+</body>
+</html>

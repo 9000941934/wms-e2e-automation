@@ -1,0 +1,15 @@
+{
+  "dbUrl": "jdbc:oracle:thin:@//WMSDEV02DB:1521/WMBDEV2F",
+  "dbUser": "MSTTST03",
+  "dbPass": "V2VsY29tZTE",
+  "topicName": "M.AIN.EOSEMS.ORDER.ORDEREVENTS.V1",
+  "queueName": "",
+  "serverUrl": "ssl://tibeln006:7305",
+  "emsUser": "admd2cwms",
+  "emsPass": "YWRtZDJjd21z",
+  "sslIdentity": "./certs/WMSESSNP.P12",
+  "sslTrustedCertificate": "./certs/MacysRootCA.pem",
+  "sslPassword": "YmFkcGFzc3dvcmQx",
+  "fillLocationNbr": "6687"
+}
+

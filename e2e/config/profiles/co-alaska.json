@@ -1,0 +1,13 @@
+{
+  "name": "co-alaska",
+  "environment": "INT",
+  "orderType": "CO",
+  "routeAttribute": "3RNH",
+  "street": "",
+  "city": "FAIRBANKS",
+  "state": "AK",
+  "zipCode": "99701",
+  "upcQty": "1941454066401:1;1941454066402:2",
+  "expectedShipDate": "",
+  "estArrivalDate": ""
+}

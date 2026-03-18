@@ -1,0 +1,26 @@
+spring:
+  profiles:
+    default: local
+  application:
+    name: order-integration
+  thymeleaf:
+    cache: false
+  servlet:
+    multipart:
+      max-file-size: 10MB
+      max-request-size: 10MB
+  autoconfigure:
+    exclude:
+      - org.springframework.boot.autoconfigure.jdbc.DataSourceAutoConfiguration
+      - org.springframework.boot.autoconfigure.orm.jpa.HibernateJpaAutoConfiguration
+
+server:
+  port: 8080
+
+order-integration:
+  generated-dir: ./generated
+  environments-dir: classpath:environments
+  xml-templates-dir: classpath:xml-templates
+  jms:
+    # Enabled for all environments. Overridden to false in application-local.yml.
+    enabled: true

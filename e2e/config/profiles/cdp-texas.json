@@ -1,0 +1,13 @@
+{
+  "name": "cdp-texas",
+  "environment": "INT",
+  "orderType": "CDP",
+  "routeAttribute": "4RNH",
+  "street": "",
+  "city": "Dallas",
+  "state": "TX",
+  "zipCode": "75201",
+  "upcQty": "1941454066404:1",
+  "expectedShipDate": "",
+  "estArrivalDate": ""
+}

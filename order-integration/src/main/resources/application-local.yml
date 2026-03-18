@@ -1,0 +1,20 @@
+# Local development profile — activated via:
+#   ./mvnw spring-boot:run -Dspring-boot.run.profiles=local
+#   or SPRING_PROFILES_ACTIVE=local
+
+spring:
+  h2:
+    console:
+      enabled: true
+      path: /h2-console
+      settings:
+        web-allow-others: false
+
+logging:
+  level:
+    com.macys.mst.orderintegration: DEBUG
+    com.macys.mst.orderintegration.db: DEBUG
+
+order-integration:
+  jms:
+    enabled: false

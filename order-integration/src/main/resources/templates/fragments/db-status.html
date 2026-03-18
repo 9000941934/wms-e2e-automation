@@ -1,0 +1,5 @@
+<div th:fragment="dbStatusBadge" xmlns:th="http://www.thymeleaf.org">
+    <mark th:if="${dbVerified == null}" class="secondary" data-testid="db-na">N/A</mark>
+    <mark th:if="${dbVerified != null && dbVerified}" class="success-mark" data-testid="db-verified">&#x2713; Verified</mark>
+    <mark th:if="${dbVerified != null && !dbVerified}" class="warning-mark" data-testid="db-not-verified">Not Verified</mark>
+</div>

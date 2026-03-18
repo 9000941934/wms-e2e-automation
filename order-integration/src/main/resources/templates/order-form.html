@@ -1,0 +1,297 @@
+<!doctype html>
+<html xmlns:th="http://www.thymeleaf.org" lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>New Order - Order Integration</title>
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/@picocss/pico@2/css/pico.min.css"
+    />
+    <link rel="stylesheet" th:href="@{/css/style.css?v=2}" />
+    <script
+      src="https://cdn.jsdelivr.net/npm/htmx.org@2.0.4/dist/htmx.min.js"
+      integrity="sha384-HGfztofotfshcF7+8n44JQL2oJmowVChPTg48S+jvZoztPfvwD79OC/LTtG6dMp+"
+      crossorigin="anonymous"
+    ></script>
+  </head>
+  <body>
+    <nav class="container">
+      <ul>
+        <li><strong>Order Integration</strong></li>
+      </ul>
+      <ul>
+        <li><a th:href="@{/}" class="contrast">New Order</a></li>
+      </ul>
+    </nav>
+
+    <main class="container">
+      <h2>Submit Orders</h2>
+
+      <details open>
+        <summary>CSV Upload</summary>
+        <form
+          method="post"
+          th:action="@{/orders/submit-csv}"
+          enctype="multipart/form-data"
+        >
+          <fieldset>
+            <label for="csv-env"
+              >Environment
+              <select
+                id="csv-env"
+                name="environment"
+                required
+                hx-get="/api/environments/test-connection"
+                hx-target="#csv-connection-status"
+                hx-swap="innerHTML"
+                hx-trigger="change"
+                hx-indicator="#csv-connection-progress"
+              >
+                <option value="" disabled selected>
+                  Select environment...
+                </option>
+                <option
+                  th:each="env : ${environments}"
+                  th:value="${env}"
+                  th:text="${env}"
+                ></option>
+              </select>
+              <progress
+                id="csv-connection-progress"
+                class="htmx-indicator"
+              ></progress>
+              <div
+                id="csv-connection-status"
+                data-testid="csv-db-connection-status"
+              ></div>
+            </label>
+
+            <label for="csv-file"
+              >CSV File
+              <input
+                type="file"
+                id="csv-file"
+                name="csvFile"
+                accept=".csv"
+                required
+              />
+            </label>
+          </fieldset>
+          <button type="submit" data-testid="submit-csv">Submit CSV</button>
+          <div class="submission-progress" style="display: none">
+            <progress data-testid="submission-progress"></progress>
+            <p data-testid="submission-message">Processing orders...</p>
+          </div>
+        </form>
+      </details>
+
+      <details>
+        <summary>Manual Order Entry</summary>
+        <form method="post" th:action="@{/orders/submit-manual}">
+          <fieldset>
+            <div class="grid">
+              <label for="manual-env"
+                >Environment
+                <select
+                  id="manual-env"
+                  name="environment"
+                  required
+                  hx-get="/api/environments/test-connection"
+                  hx-target="#manual-connection-status"
+                  hx-swap="innerHTML"
+                  hx-trigger="change"
+                  hx-indicator="#manual-connection-progress"
+                >
+                  <option value="" disabled selected>
+                    Select environment...
+                  </option>
+                  <option
+                    th:each="env : ${environments}"
+                    th:value="${env}"
+                    th:text="${env}"
+                  ></option>
+                </select>
+                <!-- Items lookup fires after connection test completes -->
+                <div
+                  id="manual-items-trigger"
+                  hx-get="/items/lookup"
+                  hx-include="#manual-env"
+                  hx-target="#item-picker-container"
+                  hx-swap="outerHTML"
+                  hx-trigger="loadItems"
+                  hx-vals='{"prodLine": "HFG"}'
+                  style="display: none"
+                ></div>
+                <progress
+                  id="manual-connection-progress"
+                  class="htmx-indicator"
+                ></progress>
+                <div
+                  id="manual-connection-status"
+                  data-testid="manual-db-connection-status"
+                ></div>
+              </label>
+              <label for="manual-order-type"
+                >Order Type
+                <select id="manual-order-type" name="orderType" required>
+                  <option
+                    th:each="type : ${orderTypes}"
+                    th:value="${type}"
+                    th:text="${type}"
+                  ></option>
+                </select>
+              </label>
+            </div>
+
+            <label for="manual-route-attr"
+              >Route Attribute (4 chars, e.g. 3RNH)
+              <input
+                type="text"
+                id="manual-route-attr"
+                name="routeAttribute"
+                pattern="[0-9A-Z]{4}"
+                maxlength="4"
+                placeholder="3RNH"
+                required
+              />
+            </label>
+
+            <label for="manual-street"
+              >Street Address
+              <input
+                type="text"
+                id="manual-street"
+                name="street"
+                placeholder="Optional"
+              />
+            </label>
+
+            <div class="grid">
+              <label for="manual-city"
+                >City
+                <input
+                  type="text"
+                  id="manual-city"
+                  name="city"
+                  placeholder="City"
+                  required
+                />
+              </label>
+              <label for="manual-state"
+                >State
+                <input
+                  type="text"
+                  id="manual-state"
+                  name="state"
+                  maxlength="2"
+                  placeholder="XX"
+                  required
+                />
+              </label>
+              <label for="manual-zip"
+                >Zip Code
+                <input
+                  type="text"
+                  id="manual-zip"
+                  name="zipCode"
+                  placeholder="00000"
+                  required
+                />
+              </label>
+            </div>
+
+            <div class="grid">
+              <label for="manual-ship-date"
+                >Expected Ship Date
+                <input
+                  type="date"
+                  id="manual-ship-date"
+                  name="expectedShipDate"
+                />
+              </label>
+              <label for="manual-arrival-date"
+                >Est. Arrival Date
+                <input
+                  type="date"
+                  id="manual-arrival-date"
+                  name="estArrivalDate"
+                />
+              </label>
+            </div>
+
+            <div id="item-picker-container">
+              <label
+                >UPC:Quantity
+                <input
+                  type="text"
+                  id="manual-upc-qty"
+                  name="upcQty"
+                  placeholder="194145406640:1;194145406640:2"
+                  required
+                />
+              </label>
+            </div>
+          </fieldset>
+          <button type="submit" data-testid="submit-manual">
+            Submit Order
+          </button>
+          <div class="submission-progress" style="display: none">
+            <progress data-testid="submission-progress"></progress>
+            <p data-testid="submission-message">Processing orders...</p>
+          </div>
+        </form>
+      </details>
+      <script>
+        document.addEventListener("DOMContentLoaded", function () {
+          // After DB connection test response is swapped in, trigger items lookup only if connected
+          document.body.addEventListener("htmx:afterSwap", function (evt) {
+            if (evt.detail.elt.id !== "manual-connection-status") return;
+            var badge = document.querySelector(
+              '#manual-connection-status [data-connected="true"]',
+            );
+            if (badge) {
+              htmx.trigger("#manual-items-trigger", "loadItems");
+            }
+          });
+
+          // Populate upc-qty from item picker checkboxes on manual form submit
+          document
+            .querySelector('form[action*="submit-manual"]')
+            .addEventListener("submit", function () {
+              var checked = document.querySelectorAll(".item-selector:checked");
+              if (checked.length === 0) return;
+              var pairs = Array.from(checked)
+                .map(function (cb) {
+                  var row = cb.closest("tr");
+                  var qty = row.querySelector(".item-qty").value || "1";
+                  return cb.value + ":" + qty;
+                })
+                .join(";");
+              document.getElementById("manual-upc-qty").value = pairs;
+            });
+
+          // Show progress bar and disable submit button on form submission
+          document
+            .querySelectorAll(
+              'form[action*="submit-csv"], form[action*="submit-manual"]',
+            )
+            .forEach(function (form) {
+              form.addEventListener("submit", function () {
+                var btn = form.querySelector('button[type="submit"]');
+                btn.disabled = true;
+                btn.setAttribute("aria-busy", "true");
+                btn.textContent = "Processing...";
+                var progress = form.querySelector(".submission-progress");
+                if (progress) progress.style.display = "";
+              });
+            });
+        });
+      </script>
+    </main>
+
+    <footer class="container">
+      <small>Order Integration Tool v1.0</small>
+    </footer>
+  </body>
+</html>

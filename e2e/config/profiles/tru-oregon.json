@@ -1,0 +1,13 @@
+{
+  "name": "tru-oregon",
+  "environment": "INT",
+  "orderType": "TRU",
+  "routeAttribute": "5RNH",
+  "street": "",
+  "city": "Portland",
+  "state": "OR",
+  "zipCode": "97201",
+  "upcQty": "1941454066405:1",
+  "expectedShipDate": "",
+  "estArrivalDate": ""
+}

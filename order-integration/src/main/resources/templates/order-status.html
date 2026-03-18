@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org" lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Order Results - Order Integration</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@picocss/pico@2/css/pico.min.css">
+    <link rel="stylesheet" th:href="@{/css/style.css?v=2}">
+    <script src="https://cdn.jsdelivr.net/npm/htmx.org@2.0.4/dist/htmx.min.js"
+            integrity="sha384-HGfztofotfshcF7+8n44JQL2oJmowVChPTg48S+jvZoztPfvwD79OC/LTtG6dMp+"
+            crossorigin="anonymous"></script>
+</head>
+<body>
+    <nav class="container">
+        <ul>
+            <li><strong>Order Integration</strong></li>
+        </ul>
+        <ul>
+            <li><a th:href="@{/}">New Order</a></li>
+        </ul>
+    </nav>
+
+    <main class="container">
+        <h2>Order Results</h2>
+
+        <div th:if="${results != null && !results.isEmpty()}">
+            <table data-testid="results-table">
+                <thead>
+                    <tr>
+                        <th>#</th>
+                        <th>Order ID</th>
+                        <th>Fulfillment #</th>
+                        <th>Type</th>
+                        <th>Items</th>
+                        <th>Status</th>
+                        <th>DB Verified</th>
+                        <th>Actions</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr th:each="result, iter : ${results}" data-testid="result-row">
+                        <td th:text="${iter.count}"></td>
+                        <td th:text="${result.orderId()}" data-testid="order-id"></td>
+                        <td th:text="${result.fulfillmentNbr()}"></td>
+                        <td th:text="${result.orderType()}"></td>
+                        <td>
+                            <span th:each="item, itemIter : ${result.items()}">
+                                <span th:text="${item.upc() + ':' + item.quantity()}"></span>
+                                <span th:if="${!itemIter.last}">; </span>
+                            </span>
+                        </td>
+                        <td>
+                            <mark th:if="${result.error() == null && result.published()}" data-testid="status-published">Published</mark>
+                            <mark th:if="${result.error() == null && !result.published()}" class="secondary" data-testid="status-generated">Generated</mark>
+                            <mark th:if="${result.error() != null}" class="error"
+                                  th:text="${result.error()}" data-testid="status-error"></mark>
+                        </td>
+                        <td th:id="'db-status-' + ${result.orderId()}"
+                            th:with="dbVerified=${result.dbVerified()}">
+                            <div th:replace="~{fragments/db-status :: dbStatusBadge}"></div>
+                        </td>
+                        <td>
+                            <button th:if="${result.error() == null}"
+                                    data-testid="refresh-db-status"
+                                    th:hx-get="@{/api/orders/{id}/db-status(id=${result.orderId()}, environment=${environment}, fulfillmentNbr=${result.fulfillmentNbr()})}"
+                                    th:hx-target="'#db-status-' + ${result.orderId()}"
+                                    hx-swap="innerHTML"
+                                    class="outline secondary"
+                                    style="padding: 0.25rem 0.5rem; font-size: 0.875rem;">
+                                &#8635;
+                            </button>
+                        </td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+
+        <div th:if="${results == null || results.isEmpty()}">
+            <p>No orders processed.</p>
+        </div>
+
+        <a th:href="@{/}" role="button" class="secondary">Submit More Orders</a>
+
+        <script>
+        document.addEventListener('DOMContentLoaded', function () {
+            var ROWS_PER_PAGE = 10;
+
+            var table = document.querySelector('[data-testid="results-table"]');
+            if (!table) return;
+
+            var rows = Array.from(table.querySelectorAll('tbody tr'));
+            if (rows.length <= ROWS_PER_PAGE) return;
+
+            var totalPages = Math.ceil(rows.length / ROWS_PER_PAGE);
+            var currentPage = 1;
+
+            // Build pagination controls
+            var controls = document.createElement('div');
+            controls.setAttribute('data-testid', 'pagination-controls');
+            controls.style.marginTop = '1rem';
+            controls.style.display = 'flex';
+            controls.style.alignItems = 'center';
+            controls.style.gap = '1rem';
+
+            var prevBtn = document.createElement('button');
+            prevBtn.textContent = 'Prev';
+            prevBtn.classList.add('secondary');
+
+            var pageIndicator = document.createElement('span');
+            pageIndicator.setAttribute('data-testid', 'page-indicator');
+
+            var nextBtn = document.createElement('button');
+            nextBtn.textContent = 'Next';
+
+            controls.appendChild(prevBtn);
+            controls.appendChild(pageIndicator);
+            controls.appendChild(nextBtn);
+
+            // Insert controls after the table's containing div
+            var tableContainer = table.parentElement;
+            tableContainer.insertAdjacentElement('afterend', controls);
+
+            function showPage(page) {
+                currentPage = page;
+
+                var start = (page - 1) * ROWS_PER_PAGE;
+                var end = start + ROWS_PER_PAGE;
+
+                rows.forEach(function (row, index) {
+                    row.style.display = (index >= start && index < end) ? '' : 'none';
+                });
+
+                pageIndicator.textContent = 'Page ' + page + ' of ' + totalPages;
+                prevBtn.disabled = page === 1;
+                nextBtn.disabled = page === totalPages;
+            }
+
+            prevBtn.addEventListener('click', function () {
+                if (currentPage > 1) showPage(currentPage - 1);
+            });
+
+            nextBtn.addEventListener('click', function () {
+                if (currentPage < totalPages) showPage(currentPage + 1);
+            });
+
+            showPage(1);
+        });
+        </script>
+    </main>
+
+    <footer class="container">
+        <small>Order Integration Tool v1.0</small>
+    </footer>
+</body>
+</html>
