@@ -129,14 +129,14 @@ export async function getValidShipmentId(envName?: string): Promise<string> {
     const connection = await getSingletonConnection(env);
     
     const query = `
-      SELECT SHIPMENT_NUMBER 
-      FROM M_SHIPMENT 
+      SELECT SHIPMENT_NUMBER
+      FROM M_SHIPMENT
       WHERE STATUS IN ('CREATED', 'WAVED', 'PICKED')
-      ORDER BY CREATE_DATE DESC NULLS LAST
+      ORDER BY DATE_CREATED DESC NULLS LAST
       FETCH FIRST 1 ROWS ONLY
     `;
     
-    const results = await executeQuery(connection, query);
+    const results = await executeQuery<{ SHIPMENT_NUMBER: string }>(connection, query);
     
     if (results && results.length > 0 && results[0].SHIPMENT_NUMBER) {
       const shipmentId = results[0].SHIPMENT_NUMBER.toString().trim();
@@ -180,14 +180,14 @@ export async function getValidToteId(envName?: string): Promise<string> {
     const connection = await getSingletonConnection(env);
     
     const query = `
-      SELECT TOTE_NUMBER 
-      FROM M_TOTE 
+      SELECT TOTE_NUMBER
+      FROM M_TOTE
       WHERE STATUS IN ('CREATED', 'INDUCTED', 'CLOSED')
-      ORDER BY CREATE_DATE DESC NULLS LAST
+      ORDER BY DATE_CREATED DESC NULLS LAST
       FETCH FIRST 1 ROWS ONLY
     `;
     
-    const results = await executeQuery(connection, query);
+    const results = await executeQuery<{ TOTE_NUMBER: string }>(connection, query);
     
     if (results && results.length > 0 && results[0].TOTE_NUMBER) {
       const toteId = results[0].TOTE_NUMBER.toString().trim();
