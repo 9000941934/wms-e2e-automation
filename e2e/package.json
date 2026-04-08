@@ -6,11 +6,24 @@
     "test": "npx playwright test",
     "test:headed": "npx playwright test --headed",
     "test:debug": "npx playwright test --debug",
+    "test:ui": "npx playwright test --ui",
+    "test:app09": "cross-env TEST_ENV=App09_OCI npx playwright test",
+    "test:app09:headed": "cross-env TEST_ENV=App09_OCI npx playwright test --headed",
+    "test:app10": "cross-env TEST_ENV=App10_OCI npx playwright test",
+    "test:app10:headed": "cross-env TEST_ENV=App10_OCI npx playwright test --headed",
+    "test:stress": "cross-env TEST_ENV=STRESS npx playwright test",
+    "test:stress:headed": "cross-env TEST_ENV=STRESS npx playwright test --headed",
+    "report": "npx playwright show-report",
     "typecheck": "tsc --noEmit"
   },
   "devDependencies": {
     "@playwright/test": "^1.50.0",
     "@types/node": "^22.0.0",
+    "cross-env": "^7.0.3",
     "typescript": "^5.7.0"
+  },
+  "dependencies": {
+    "dotenv": "^17.3.1",
+    "oracledb": "^6.10.0"
   }
 }

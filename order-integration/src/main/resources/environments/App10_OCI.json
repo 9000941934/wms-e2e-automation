@@ -1,6 +1,6 @@
 {
-	"dbUrl":"jdbc:oracle:thin:@//WMSDEV02DB:1521/WMBDEV2F",
-	"dbUser":"MSTTST10",
+	"dbUrl":"jdbc:oracle:thin:@//WMSTS10FDB:1521/WMSTS10F",
+	"dbUser":"MSTGYPRD",
 	"dbPass":"bXN0dHN0IzA=",
 	"topicName":"",
 	"queueName":"M.D2C.WMGY.ORDER.OSM.EVENT.RECEIVE",

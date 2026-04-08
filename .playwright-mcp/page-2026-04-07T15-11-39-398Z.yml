@@ -1,0 +1,189 @@
+- generic:
+  - navigation [ref=e1]:
+    - generic [ref=e2]:
+      - link [ref=e4] [cursor=pointer]:
+        - /url: "#"
+        - img [ref=e5]
+      - list [ref=e7]:
+        - listitem [ref=e8]:
+          - link "No Printer Selected" [ref=e9] [cursor=pointer]:
+            - /url: "#"
+            - img "No Printer Selected" [ref=e10]
+        - listitem [ref=e11]:
+          - paragraph [ref=e12]: "WELCOME: Vamshi Manukonda"
+        - listitem [ref=e13]:
+          - link "LOGOUT" [ref=e14] [cursor=pointer]:
+            - /url: "#"
+  - generic [ref=e15]:
+    - generic:
+      - generic:
+        - generic:
+          - link "My Favorites" [ref=e16] [cursor=pointer]:
+            - /url: "#Favorites"
+          - link "MHE" [ref=e17] [cursor=pointer]:
+            - /url: "#MHE"
+          - link "PROTEUS" [ref=e18] [cursor=pointer]:
+            - /url: "#PROTEUS"
+          - link "SOP" [ref=e19] [cursor=pointer]:
+            - /url: "#SOP"
+          - link "TALOS" [ref=e20] [cursor=pointer]:
+            - /url: "#TALOS"
+    - generic [ref=e21]:
+      - generic [ref=e22]:
+        - generic:
+          - generic [ref=e24]:
+            - generic [ref=e26] [cursor=pointer]: ATLAS
+            - generic [ref=e29]:
+              - list
+          - generic [ref=e31]:
+            - generic [ref=e33] [cursor=pointer]: Manifest Package
+            - generic [ref=e36]:
+              - textbox [ref=e38]
+              - list
+      - generic [ref=e40]:
+        - table [ref=e41]:
+          - rowgroup [ref=e42]:
+            - 'row "Package Number: 123456 Manifest Print Label Edit Shipment Address" [ref=e135]':
+              - 'cell "Package Number: 123456" [ref=e136]':
+                - text: "Package Number:"
+                - textbox [ref=e45]: "123456"
+              - cell "Manifest" [ref=e46]:
+                - button "Manifest" [disabled] [ref=e47]
+              - cell "Print Label" [ref=e48]:
+                - button "Print Label" [disabled] [ref=e49]
+              - cell "Edit Shipment Address" [ref=e50]:
+                - button "Edit Shipment Address" [active] [ref=e51] [cursor=pointer]
+        - generic:
+          - table [ref=e53]:
+            - rowgroup [ref=e54]:
+              - row "Package Number:" [ref=e55]:
+                - cell "Package Number:" [ref=e56]
+                - cell [ref=e57]
+              - row "Order:" [ref=e58]:
+                - cell "Order:" [ref=e59]
+                - cell [ref=e60]
+              - row "Package Status:" [ref=e61]:
+                - cell "Package Status:" [ref=e62]
+                - cell [ref=e63]
+              - row "Ship To Name:" [ref=e64]:
+                - cell "Ship To Name:" [ref=e65]
+                - cell [ref=e66]
+              - row "Address Line 1:" [ref=e67]:
+                - cell "Address Line 1:" [ref=e68]
+                - cell [ref=e69]
+              - row "Address Line 2:" [ref=e70]:
+                - cell "Address Line 2:" [ref=e71]
+                - cell [ref=e72]
+              - row "Address Line 3:" [ref=e73]:
+                - cell "Address Line 3:" [ref=e74]
+                - cell [ref=e75]
+              - row "City:" [ref=e76]:
+                - cell "City:" [ref=e77]
+                - cell [ref=e78]
+              - row "State:" [ref=e79]:
+                - cell "State:" [ref=e80]
+                - cell [ref=e81]
+              - row "Zip:" [ref=e82]:
+                - cell "Zip:" [ref=e83]
+                - cell [ref=e84]
+              - row "Country:" [ref=e85]:
+                - cell "Country:" [ref=e86]
+                - cell [ref=e87]
+          - table [ref=e89]:
+            - rowgroup [ref=e90]:
+              - 'row "Weight(LB): ^Actual: Est:" [ref=e91]':
+                - cell "Weight(LB):" [ref=e92]
+                - 'cell "^Actual: Est:" [ref=e93]':
+                  - text: "^Actual:"
+                  - textbox "Please download client zip(scroll to bottom) to read weight scale" [ref=e94]
+                  - text: "Est:"
+              - row "Box/Bag:" [ref=e95]:
+                - cell "Box/Bag:" [ref=e96]
+                - cell [ref=e97]:
+                  - combobox [ref=e98]:
+                    - option "BAG 12 x 9"
+                    - option "BAG 12 x 9"
+                    - option "BAG 12 x 9"
+                    - option "BAG 15.5 x 12"
+                    - option "BAG 15.5 x 12"
+                    - option "BAG 15.5 x 12"
+                    - option "BAG 19 x 14.75"
+                    - option "BAG 19 x 14.75"
+                    - option "BAG 19 x 14.75"
+                    - option "BAG 24 x 19.25"
+                    - option "BAG 24 x 19.25"
+                    - option "BAG 24 x 19.25"
+                    - option "BAG 27 x 24"
+                    - option "BAG 27 x 24"
+                    - option "BAG 27 x 24"
+                    - option "BAG 33 x 32 +6bg"
+                    - option "BAG 33 x 32 +6bg"
+                    - option "BAG 33 x 32 +6bg"
+                    - option "BAG 38 x 33 +12bg"
+                    - option "BAG 38 x 33 +12bg"
+                    - option "BAG 38 x 33 +12bg"
+                    - option "BOX BOX 01"
+                    - option "BOX BOX 02"
+                    - option "BOX BOX 03"
+                    - option "BOX BOX 04"
+                    - option "BOX BOX 05"
+                    - option "BOX BOX 06"
+                    - option "BOX BOX 07"
+                    - option "BOX BOX 08"
+                    - option "BOX BOX 09"
+                    - option "BOX BOX 10"
+                    - option "BOX BOX 11"
+                    - option "BOX BOX 12"
+                    - option "BTY BTY 01"
+                    - option "BTY BTY 02"
+                    - option "BTY BTY 03"
+                    - option "BTY BTY 04"
+                    - option "BTY BTY 05"
+                    - option "BTY BTY 06"
+                    - option "BTY BTY 07"
+                    - option "BTY BTY 09"
+                    - option "BTY BTY 10"
+                    - option "JWL J1 9x5.6x1.5"
+                    - option "JWL J2 6.75x5.7x2.6"
+                    - option "JWL J3 10.5x6.55x2.75"
+                    - option "JWL W1 6.5x4.6x4.3"
+                    - option "JWL W2 9.85x5.75x4.75"
+                    - option "JWL W3 14.25x4.25x4"
+              - 'row "Dimension: L: W: H:" [ref=e99]':
+                - cell "Dimension:" [ref=e100]
+                - 'cell "L: W: H:" [ref=e101]':
+                  - text: "L:"
+                  - textbox [ref=e102]
+                  - text: "W:"
+                  - textbox [ref=e103]
+                  - text: "H:"
+                  - textbox [ref=e104]
+              - row "Ship via:" [ref=e105]:
+                - cell "Ship via:" [ref=e106]
+                - cell [ref=e107]
+              - row "Tracking nbr:" [ref=e108]:
+                - cell "Tracking nbr:" [ref=e109]
+                - cell [ref=e110]
+              - row "Alternate Tracking nbr:" [ref=e111]:
+                - cell "Alternate Tracking nbr:" [ref=e112]
+                - cell [ref=e113]
+              - row "Declared Value:" [ref=e114]:
+                - cell "Declared Value:" [ref=e115]
+                - cell [ref=e116]
+              - row "Base Amount:" [ref=e117]:
+                - cell "Base Amount:" [ref=e118]
+                - cell [ref=e119]
+              - row "Additional Amount:" [ref=e120]:
+                - cell "Additional Amount:" [ref=e121]
+                - cell [ref=e122]
+              - row "Insurance Amount:" [ref=e123]:
+                - cell "Insurance Amount:" [ref=e124]
+                - cell [ref=e125]
+              - row "Total Shipping Amount:" [ref=e126]:
+                - cell "Total Shipping Amount:" [ref=e127]
+                - cell [ref=e128]
+  - contentinfo [ref=e129]:
+    - paragraph [ref=e131]:
+      - link "LOGOUT" [ref=e132] [cursor=pointer]:
+        - /url: "#"
+    - paragraph [ref=e134]: "@2026 Macy's Systems & Technology"

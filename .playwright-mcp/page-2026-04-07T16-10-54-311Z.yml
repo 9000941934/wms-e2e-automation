@@ -1,0 +1,59 @@
+- generic [ref=e1]:
+  - navigation [ref=e2]:
+    - generic [ref=e3]:
+      - link [ref=e5] [cursor=pointer]:
+        - /url: "#"
+        - img [ref=e6]
+      - list [ref=e8]:
+        - listitem [ref=e9]:
+          - link "No Printer Selected" [ref=e10] [cursor=pointer]:
+            - /url: "#"
+            - img "No Printer Selected" [ref=e11]
+        - listitem [ref=e12]:
+          - paragraph [ref=e13]: "WELCOME: Vamshi Manukonda"
+        - listitem [ref=e14]:
+          - link "LOGOUT" [ref=e15] [cursor=pointer]:
+            - /url: "#"
+  - generic [ref=e18]:
+    - generic:
+      - generic [ref=e20]:
+        - generic [ref=e22] [cursor=pointer]: PROTEUS
+        - list [ref=e40]:
+          - listitem [ref=e41] [cursor=pointer]: WAVELESS
+          - listitem [ref=e42] [cursor=pointer]: Storage Optimization
+          - listitem [ref=e43] [cursor=pointer]: PROTEUS
+          - listitem [ref=e44] [cursor=pointer]: GEN_CONFIG
+          - listitem [ref=e45] [cursor=pointer]: ATLAS
+          - listitem [ref=e46] [cursor=pointer]: ARES
+          - listitem [ref=e47] [cursor=pointer]: TALOS
+      - generic [ref=e27]:
+        - generic [ref=e29] [cursor=pointer]: Select a menu
+        - generic [ref=e32]:
+          - textbox [active] [ref=e34]
+          - list [ref=e48]:
+            - listitem [ref=e49]: Recommend and Run Wave
+            - listitem [ref=e50] [cursor=pointer]: Run Wave
+            - listitem [ref=e51] [cursor=pointer]: Run WorkPlan
+            - listitem [ref=e52]: Administration
+            - listitem [ref=e53] [cursor=pointer]: Picking Dashboard Configuration
+            - listitem [ref=e54] [cursor=pointer]: Proteus Administration
+            - listitem [ref=e55]: Dashboard
+            - listitem [ref=e56] [cursor=pointer]: Picking Dashboard
+            - listitem [ref=e57] [cursor=pointer]: Wave Dashboard
+            - listitem [ref=e58] [cursor=pointer]: Order Dashboard
+            - listitem [ref=e59] [cursor=pointer]: Replenishment Dashboard
+            - listitem [ref=e60]: Replenishment Recommendation
+            - listitem [ref=e61] [cursor=pointer]: Run Replenishment
+            - listitem [ref=e62] [cursor=pointer]: Import UPC Move List
+            - listitem [ref=e63] [cursor=pointer]: Generate Replenishments for Unselected Orders
+            - listitem [ref=e64]: History
+            - listitem [ref=e65] [cursor=pointer]: Pack Wave Release History
+            - listitem [ref=e66]: WorkPlan
+            - listitem [ref=e67] [cursor=pointer]: Work Plan Inquiry
+            - listitem [ref=e68] [cursor=pointer]: Work Plan Console - Automation
+  - contentinfo [ref=e35]:
+    - generic [ref=e36]:
+      - link "LOGOUT" [ref=e37] [cursor=pointer]:
+        - /url: "#"
+      - paragraph
+    - paragraph [ref=e39]: "@2026 Macy's Systems & Technology"

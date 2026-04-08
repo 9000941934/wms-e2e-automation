@@ -1,0 +1,301 @@
+- generic [active]:
+  - navigation [ref=e1]:
+    - generic [ref=e2]:
+      - link [ref=e4] [cursor=pointer]:
+        - /url: "#"
+        - img [ref=e5]
+      - list [ref=e7]:
+        - listitem [ref=e8]:
+          - link "No Printer Selected" [ref=e9] [cursor=pointer]:
+            - /url: "#"
+            - img "No Printer Selected" [ref=e10]
+        - listitem [ref=e11]:
+          - paragraph [ref=e12]: "WELCOME: Vamshi Manukonda"
+        - listitem [ref=e13]:
+          - link "LOGOUT" [ref=e14] [cursor=pointer]:
+            - /url: "#"
+  - generic [ref=e15]:
+    - generic:
+      - generic:
+        - generic:
+          - link "My Favorites" [ref=e16] [cursor=pointer]:
+            - /url: "#Favorites"
+          - link "MHE" [ref=e17] [cursor=pointer]:
+            - /url: "#MHE"
+          - link "PROTEUS" [ref=e18] [cursor=pointer]:
+            - /url: "#PROTEUS"
+          - link "SOP" [ref=e19] [cursor=pointer]:
+            - /url: "#SOP"
+          - link "TALOS" [ref=e20] [cursor=pointer]:
+            - /url: "#TALOS"
+    - generic [ref=e21]:
+      - generic [ref=e22]:
+        - generic:
+          - generic [ref=e24]:
+            - generic [ref=e26] [cursor=pointer]: TALOS
+            - generic [ref=e29]:
+              - list
+          - generic [ref=e31]:
+            - generic [ref=e33] [cursor=pointer]: Package Inquiry
+            - generic [ref=e36]:
+              - textbox [ref=e38]
+              - list
+      - status
+      - generic [ref=e39]:
+        - generic [ref=e40]:
+          - generic [ref=e41]:
+            - heading " Search Screen" [level=3] [ref=e45]:
+              - generic [ref=e46]: 
+              - text: Search Screen
+            - generic [ref=e48]:
+              - textbox "Enter Package" [ref=e50]
+              - textbox "Enter Work Plan" [ref=e52]
+              - textbox "Enter Shipment" [ref=e54]
+              - textbox "Enter Location" [ref=e56]
+              - textbox "Enter Chute" [ref=e58]
+              - textbox "Enter Tote Number" [ref=e60]
+              - textbox "Enter Reference Tote Number" [ref=e62]
+              - textbox "Enter Reservation Number" [ref=e64]
+              - textbox "Enter Pick Label" [ref=e66]
+          - generic [ref=e67]:
+            - heading " Advanced Search Criteria" [level=4] [ref=e70]:
+              - generic [ref=e71]: 
+              - text: Advanced Search Criteria
+            - generic [ref=e72]:
+              - generic [ref=e73]:
+                - generic [ref=e74]: Ship Via
+                - combobox "Ship Via" [ref=e75]:
+                  - option "No Ship Via"
+                  - option "CALL - CALL"
+                  - option "F2D - FedEx 2nd Day"
+                  - option "F2DR - FedEx 2nd Day Residential"
+                  - option "F2DS - FedEx 2nd Day Sat Pickup"
+                  - option "FC - USPS First Class"
+                  - option "FCA - USPS First Class APO/FPO"
+                  - option "FEDG - FEDEX GROUND"
+                  - option "FEDH - FedEx Ground Home Delivery"
+                  - option "FEGR - FedEx Ground Residential"
+                  - option "FPO - FedEx Priority Overnight"
+                  - option "FPO1 - FedEx Priority Overnight Sat Delivery"
+                  - option "FPOR - FedEx Priority Overnight Residential"
+                  - option "FPOS - FedEx Priority Overnight Sat Pickup"
+                  - option "FSO - FedEx Standard Overnight"
+                  - option "FSOR - FedEx Standard Overnight Residential"
+                  - option "FSOS - FedEx Standard Overnight Sat Pickup"
+                  - option "FSP - FedEx SmartPost"
+                  - option "FSPL - FedEx SmartPost Lightweight"
+                  - option "FXS - FedEx Express Saver"
+                  - option "FXSR - FedEx Express Saver Residential"
+                  - option "FXSS - FedEx Express Saver Sat Pickup"
+                  - option "HZA1 - Hazmat APO/FPO level 1"
+                  - option "HZA2 - Hazmat APO/FPO level 2"
+                  - option "HZA3 - Hazmat APO/FPO level 3"
+                  - option "HZN1 - Hazmat No PO Box service level 1"
+                  - option "HZN2 - Hazmat No PO Box service level 2"
+                  - option "HZP1 - Hazmat PO Box service level 1"
+                  - option "HZP2 - Hazmat PO Box service level 2"
+                  - option "HZP3 - Hazmat PO Box service level 3"
+                  - option "OTG - OnTrac Ground"
+                  - option "PM - USPS Priority Mail"
+                  - option "PMA - USPS Priority Mail APO/FPO"
+                  - option "RDWY - Roadway"
+                  - option "SCH - UPS SurePost CH Bypass – USPS Delivery"
+                  - option "SCHL - UPS SurePost Lightweight CH Bypass"
+                  - option "SGV - UPS SurePost GV Bypass – USPS Delivery"
+                  - option "SGVL - UPS SurePost Lightweight GV Bypass"
+                  - option "SNJ - UPS SurePost NJ Bypass"
+                  - option "SNJL - UPS SureP LW NJ"
+                  - option "SOR - UPS SurePost OR Bypass – USPS Delivery"
+                  - option "SORL - UPS SurePost Lightweight OR Bypass"
+                  - option "SPU - UPS SurePost – USPS Delivery"
+                  - option "SPUL - UPS SurePost Lightweight – USPS Delivery"
+                  - option "SSC - UPS SurePost SC Bypass – USPS Delivery"
+                  - option "SSCL - UPS SurePost Lightweight SC Bypass"
+                  - option "STX - UPS SurePost TX Bypass – USPS Delivery"
+                  - option "STXL - UPS SurePost Lightweight TX Bypass"
+                  - option "U1 - UPS Next Day Air Commercial"
+                  - option "U1R - UPS Next Day Air Residential"
+                  - option "U1RA - UPS Next Day Air Sat Delivery Residential"
+                  - option "U1RP - UPS Next Day Air Sat Pickup Residential"
+                  - option "U1SA - UPS Next Day Air Sat Delivery Commercial"
+                  - option "U1SP - UPS Next Day Air Sat Pickup Commercial"
+                  - option "U1SR - UPS Next Day Saver Residential"
+                  - option "U1SV - UPS Next Day Saver Commercial"
+                  - option "U2 - UPS 2nd Day Commercial"
+                  - option "U2R - UPS 2nd Day Residential"
+                  - option "U3 - UPS 3 Day Select Commercial"
+                  - option "U3R - UPS 3 Day Select Residential"
+                  - option "UGC - UPS Ground Commercial"
+                  - option "UGR - UPS Ground Residential"
+                  - option "UGV - UPS SurePost GV Bypass – UPS Delivery"
+                  - option "UMI - UPS Mail Innovations Parcel Select"
+                  - option "UMIL - UPS Mail Innovations"
+                  - option "UMIS - UPS MI SURFACE ONLY"
+                  - option "USC - UPS SurePost SC Bypass – UPS Delivery"
+                  - option "USP - UPS SurePost – UPS Delivery"
+                  - option "UZBC - UPS Bypass GV Commercial"
+                  - option "UZBR - UPS Bypass GV Residential"
+                  - option "UZCC - UPS Bypass CH Commercial"
+                  - option "UZCR - UPS Bypass CH Residential"
+                  - option "UZNC - UPS Bypass NJ Commercial"
+                  - option "UZNR - UPS Bypass NJ Residential"
+                  - option "UZOC - UPS Bypass OR Commercial"
+                  - option "UZOR - UPS Bypass OR Residential"
+                  - option "UZSC - UPS Bypass SC Commercial"
+                  - option "UZSR - UPS Bypass SC Residential"
+                  - option "UZTC - UPS Bypass TX Commercial"
+                  - option "UZTR - UPS Bypass TX Residential"
+                  - option "UZUC - UPS Bypass SB Commercial"
+                  - option "UZUR - UPS Bypass SB Residential"
+                  - option "YELL - Yellow"
+              - generic [ref=e76]:
+                - generic [ref=e77]: From Status
+                - combobox "From Status" [ref=e78]:
+                  - option "Not Printed"
+                  - option "Printed" [selected]
+                  - option "Incomplete"
+                  - option "Sorted"
+                  - option "In Packing"
+                  - option "Packed"
+                  - option "Weighed"
+                  - option "Manifested"
+                  - option "Loaded on truck"
+                  - option "Shipped"
+                  - option "Cancelled"
+                  - option "Soft Purge"
+              - generic [ref=e79]:
+                - generic [ref=e80]: To Status
+                - combobox "To Status" [ref=e81]:
+                  - option "Not Printed"
+                  - option "Printed"
+                  - option "Incomplete"
+                  - option "Sorted"
+                  - option "In Packing"
+                  - option "Packed" [selected]
+                  - option "Weighed"
+                  - option "Manifested"
+                  - option "Loaded on truck"
+                  - option "Shipped"
+                  - option "Cancelled"
+                  - option "Soft Purge"
+        - button "Display Columns..." [ref=e83] [cursor=pointer]
+        - generic:
+          - generic [ref=e84] [cursor=pointer]:
+            - generic [ref=e85]: 
+            - button "Clear" [ref=e86]
+          - generic [ref=e87] [cursor=pointer]:
+            - generic [ref=e88]: 
+            - button "Search" [ref=e89]
+    - generic:
+      - generic:
+        - grid "Package Status Total Quantity Work Plan Work Plan Status Work Type Packing Station Cubby Location Shipment Ship Via Location Tracking Number Chute Tote Reference Tote Page 1 of 0 No Records to display" [ref=e92]:
+          - rowgroup [ref=e93]:
+            - rowheader "Package Status Total Quantity Work Plan Work Plan Status Work Type Packing Station Cubby Location Shipment Ship Via Location Tracking Number Chute Tote Reference Tote" [ref=e94]:
+              - columnheader [ref=e95]:
+                - checkbox [ref=e97]
+              - columnheader "Package" [ref=e98]:
+                - generic [ref=e100] [cursor=pointer]: Package
+              - columnheader "Status" [ref=e103]:
+                - generic [ref=e105] [cursor=pointer]: Status
+              - columnheader "Total Quantity" [ref=e106]:
+                - generic [ref=e108] [cursor=pointer]: Total Quantity
+              - columnheader "Work Plan" [ref=e109]:
+                - generic [ref=e111] [cursor=pointer]: Work Plan
+              - columnheader "Work Plan Status" [ref=e112]:
+                - generic [ref=e114] [cursor=pointer]: Work Plan Status
+              - columnheader "Work Type" [ref=e115]:
+                - generic [ref=e117] [cursor=pointer]: Work Type
+              - columnheader "Packing Station" [ref=e118]:
+                - generic [ref=e120] [cursor=pointer]: Packing Station
+              - columnheader "Cubby Location" [ref=e121]:
+                - generic [ref=e123] [cursor=pointer]: Cubby Location
+              - columnheader "Shipment" [ref=e124]:
+                - generic [ref=e126] [cursor=pointer]: Shipment
+              - columnheader "Ship Via" [ref=e127]:
+                - generic [ref=e129] [cursor=pointer]: Ship Via
+              - columnheader "Location" [ref=e130]:
+                - generic [ref=e132] [cursor=pointer]: Location
+              - columnheader "Tracking Number" [ref=e133]:
+                - generic [ref=e135] [cursor=pointer]: Tracking Number
+              - columnheader "Chute" [ref=e136]:
+                - generic [ref=e138] [cursor=pointer]: Chute
+              - columnheader "Tote" [ref=e139]:
+                - generic [ref=e141] [cursor=pointer]: Tote
+              - columnheader "Reference Tote" [ref=e142]:
+                - generic [ref=e144] [cursor=pointer]: Reference Tote
+        - generic [ref=e145]:
+          - generic:
+            - grid "Package Status Total Quantity Work Plan Work Plan Status Work Type Packing Station Cubby Location Shipment Ship Via Location Tracking Number Chute Tote Reference Tote Page 1 of 0 No Records to display":
+              - rowgroup:
+                - row:
+                  - gridcell
+                  - gridcell
+                  - gridcell
+                  - gridcell
+                  - gridcell
+                  - gridcell
+                  - gridcell
+                  - gridcell
+                  - gridcell
+                  - gridcell
+                  - gridcell
+                  - gridcell
+                  - gridcell
+                  - gridcell
+                  - gridcell
+                  - gridcell
+      - group [ref=e147]:
+        - row "Page 1 of 0 No Records to display" [ref=e148]:
+          - rowgroup [ref=e149]:
+            - row "Page 1 of 0 No Records to display" [ref=e150]:
+              - cell [ref=e151]
+              - cell "Page 1 of 0" [ref=e152]:
+                - table [ref=e153]:
+                  - rowgroup [ref=e154]:
+                    - row "Page 1 of 0" [ref=e155]:
+                      - cell [ref=e156]
+                      - cell [ref=e158]
+                      - cell [ref=e160]
+                      - cell "Page 1 of 0" [ref=e162]:
+                        - text: Page
+                        - textbox [ref=e163]: "1"
+                        - text: of 0
+                      - cell [ref=e164]
+                      - cell [ref=e166] [cursor=pointer]
+                      - cell [ref=e168] [cursor=pointer]
+                      - cell [ref=e170]:
+                        - listbox [ref=e171]:
+                          - option "20"
+                          - option "50"
+                          - option "100"
+              - cell "No Records to display" [ref=e172]:
+                - generic [ref=e173]: No Records to display
+    - generic:
+      - link "View Header" [ref=e174] [cursor=pointer]:
+        - /url: javascript:void(0);
+      - link "View Details" [ref=e175] [cursor=pointer]:
+        - /url: javascript:void(0)
+        - button "View Details" [ref=e176]
+      - link "Cancel" [ref=e177] [cursor=pointer]:
+        - /url: javascript:void(0)
+        - button "Cancel" [ref=e178]
+      - link "View Invoice" [ref=e179] [cursor=pointer]:
+        - /url: javascript:void(0)
+        - button "View Invoice" [ref=e180]
+      - link "Print Invoice" [ref=e181] [cursor=pointer]:
+        - /url: javascript:void(0)
+        - button "Print Invoice" [ref=e182]
+      - link "View Shipment Label" [ref=e183] [cursor=pointer]:
+        - /url: javascript:void(0)
+        - button "View Shipment Label" [ref=e184]
+      - link "Print Shipment Label" [ref=e185] [cursor=pointer]:
+        - /url: javascript:void(0)
+        - button "Print Shipment Label" [ref=e186]
+      - link "View WorkLog" [ref=e187] [cursor=pointer]:
+        - /url: javascript:void(0)
+        - button "View WorkLog" [ref=e188]
+  - contentinfo [ref=e189]:
+    - paragraph [ref=e191]:
+      - link "LOGOUT" [ref=e192] [cursor=pointer]:
+        - /url: "#"
+    - paragraph [ref=e194]: "@2026 Macy's Systems & Technology"

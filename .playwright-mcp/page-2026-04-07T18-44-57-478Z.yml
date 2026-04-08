@@ -1,0 +1,39 @@
+- generic [active] [ref=e1]:
+  - navigation [ref=e2]:
+    - generic [ref=e3]:
+      - link [ref=e5] [cursor=pointer]:
+        - /url: "#"
+        - img [ref=e6]
+      - list [ref=e8]:
+        - listitem [ref=e9]:
+          - link "No Printer Selected" [ref=e10] [cursor=pointer]:
+            - /url: "#"
+            - img "No Printer Selected" [ref=e11]
+        - listitem [ref=e12]:
+          - paragraph [ref=e13]: "WELCOME: Vamshi Manukonda"
+        - listitem [ref=e14]:
+          - link "LOGOUT" [ref=e15] [cursor=pointer]:
+            - /url: "#"
+  - generic [ref=e18]:
+    - generic:
+      - generic [ref=e20]:
+        - generic [ref=e22] [cursor=pointer]: TALOS
+        - list [ref=e40]:
+          - listitem [ref=e41] [cursor=pointer]: WAVELESS
+          - listitem [ref=e42] [cursor=pointer]: Storage Optimization
+          - listitem [ref=e43] [cursor=pointer]: PROTEUS
+          - listitem [ref=e44] [cursor=pointer]: GEN_CONFIG
+          - listitem [ref=e45] [cursor=pointer]: ATLAS
+          - listitem [ref=e46] [cursor=pointer]: ARES
+          - listitem [ref=e47] [cursor=pointer]: TALOS
+      - generic [ref=e27]:
+        - generic [ref=e29] [cursor=pointer]: Select a menu
+        - generic [ref=e32]:
+          - textbox [ref=e34]
+          - list
+  - contentinfo [ref=e35]:
+    - generic [ref=e36]:
+      - link "LOGOUT" [ref=e37] [cursor=pointer]:
+        - /url: "#"
+      - paragraph
+    - paragraph [ref=e39]: "@2026 Macy's Systems & Technology"

@@ -1,0 +1,16 @@
+- generic [active] [ref=e1]:
+  - navigation [ref=e2]:
+    - link [ref=e4] [cursor=pointer]:
+      - /url: "#"
+      - img [ref=e5]
+  - generic [ref=e8]:
+    - paragraph [ref=e11]:
+      - emphasis [ref=e12]: Sorry, we were not able to find a user with that username and password.
+    - heading "Network Sign In" [level=2] [ref=e15]
+    - generic [ref=e16]:
+      - img [ref=e18]
+      - textbox "Username" [ref=e21]
+      - textbox "Password" [ref=e24]
+    - button "Submit" [ref=e29] [cursor=pointer]
+  - contentinfo [ref=e30]:
+    - paragraph [ref=e33]: "@2015 Macy's Systems & Technology"

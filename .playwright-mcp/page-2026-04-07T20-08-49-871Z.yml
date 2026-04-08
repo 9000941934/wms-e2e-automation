@@ -1,0 +1,60 @@
+- generic [ref=e1]:
+  - navigation [ref=e2]:
+    - generic [ref=e3]:
+      - link [ref=e5] [cursor=pointer]:
+        - /url: "#"
+        - img [ref=e6]
+      - list [ref=e8]:
+        - listitem [ref=e9]:
+          - link "No Printer Selected" [ref=e10] [cursor=pointer]:
+            - /url: "#"
+            - img "No Printer Selected" [ref=e11]
+        - listitem [ref=e12]:
+          - paragraph [ref=e13]: "WELCOME: Vamshi Manukonda"
+        - listitem [ref=e14]:
+          - link "LOGOUT" [ref=e15] [cursor=pointer]:
+            - /url: "#"
+  - generic [ref=e18]:
+    - generic:
+      - generic [ref=e20]:
+        - generic [ref=e22] [cursor=pointer]: TALOS
+        - generic [ref=e25]:
+          - list
+      - generic [ref=e27]:
+        - generic [ref=e29] [cursor=pointer]: Select a menu
+        - generic [ref=e32]:
+          - textbox [active] [ref=e34]
+          - list [ref=e40]:
+            - listitem [ref=e41]: User Management
+            - listitem [ref=e42] [cursor=pointer]: Users
+            - listitem [ref=e43] [cursor=pointer]: Menu List
+            - listitem [ref=e44] [cursor=pointer]: Roles
+            - listitem [ref=e45] [cursor=pointer]: Menu Role Access
+            - listitem [ref=e46]: Inbound
+            - listitem [ref=e47] [cursor=pointer]: Intiate ASN
+            - listitem [ref=e48] [cursor=pointer]: Transfer ASN
+            - listitem [ref=e49] [cursor=pointer]: Create ASN
+            - listitem [ref=e50]: Tote Management
+            - listitem [ref=e51] [cursor=pointer]: Tote Inquiry
+            - listitem [ref=e52] [cursor=pointer]: Tote Detail Inquiry
+            - listitem [ref=e53]: Packing Management
+            - listitem [ref=e54] [cursor=pointer]: Shipment Inquiry
+            - listitem [ref=e55] [cursor=pointer]: Package Detail Inquiry
+            - listitem [ref=e56] [cursor=pointer]: Sorter and Exceptions Inventory
+            - listitem [ref=e57] [cursor=pointer]: Shipment Detail Inquiry
+            - listitem [ref=e58] [cursor=pointer]: Beauty Box
+            - listitem [ref=e59] [cursor=pointer]: Package Inquiry
+            - listitem [ref=e60]: Return Process
+            - listitem [ref=e61] [cursor=pointer]: Customer Order
+            - listitem [ref=e62]: Work Log
+            - listitem [ref=e63] [cursor=pointer]: Work Log Details
+            - listitem [ref=e64] [cursor=pointer]: Work Assignment Summary
+            - listitem [ref=e65] [cursor=pointer]: Work Assignment
+            - listitem [ref=e66]: Item Management
+            - listitem [ref=e67] [cursor=pointer]: Item Attributes
+  - contentinfo [ref=e35]:
+    - generic [ref=e36]:
+      - link "LOGOUT" [ref=e37] [cursor=pointer]:
+        - /url: "#"
+      - paragraph
+    - paragraph [ref=e39]: "@2026 Macy's Systems & Technology"
